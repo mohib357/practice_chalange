@@ -1,0 +1,25 @@
+* {
+    background-image: url("https://insaf24.com/wp-content/uploads/Islami-Andolan-Bangladesh-1068x724.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+p,
+span,
+h4,
+li {
+    font-size: 20px;
+}
+button{
+    padding: 10px;
+    font-size: 20px;
+    border: 2px solid rgb(234, 0, 255);
+    border-radius: 20px;
+    margin: 20px 15px 40px 15px;
+    align-items: center;
+}
+.btn{
+    text-align: center;
+    gap: 50px;
+}
